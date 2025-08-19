@@ -7,7 +7,8 @@
   - 🌌 Space  
   - 🏢 Office  
   - 🌲 Forest  
-  - 🔬 Lab  
+  - 🔬 Lab 
+  - 🪨 Cave  
 
 ---
 
