@@ -37,3 +37,9 @@ Add them to your PATH environment variable.
 ### Frontend
 - Node.js v18+
 - npm or yarn
+
+Navigate to the frontend folder and install dependencies.
+```bash
+cd frontend
+npm install
+```
