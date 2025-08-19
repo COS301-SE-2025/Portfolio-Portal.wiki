@@ -20,17 +20,17 @@ Portfolio Portal has two main components:
 ```bash
 sudo apt update
 sudo apt install graphicsmagick tesseract-ocr poppler-utils ghostscript
-
+```
 
 **macOS (Homebrew)**
 ```bash
 brew install graphicsmagick tesseract poppler ghostscript
-
+```
 
 **Windows**
 ```bash
 Install: GraphicsMagick, Tesseract OCR for Windows, Poppler, Ghostscript.
-
+```
 Add them to your PATH environment variable.
 
 
