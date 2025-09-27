@@ -403,6 +403,8 @@ Source: https://sketchfab.com/3d-models/astronaught-641b4b2e30fe4fc7898c5dee37b8
 Title: Astronaught  
 */
 
+---
+
 ## 8.2. Office Page v1 (professional):
 ```javascript
 /*
@@ -413,6 +415,8 @@ License: CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
 Source: https://sketchfab.com/3d-models/office-room-15-low-poly-3d-model-0402e7c67e0e4a6abc51a7269f59600a  
 Title: Office Room 15 Low-poly 3D model  
 */
+
+---
 
 ## 8.3. Forest Page v1 (professional):
 ```javascript
@@ -427,6 +431,8 @@ Title: Office Room 15 Low-poly 3D model
 // If you use this 3D model in your project be sure to copy paste this credit wherever you share it:  
 // This work is based on "Low Poly Forest Campfire [Updated]" (https://sketchfab.com/3d-models/low-poly-forest-campfire-updated-af086b62a4c84ea89eda895b23d64813)  
 // by Minzkraut (https://sketchfab.com/Minzkraut) licensed under CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)  
+
+---
 
 ## 8.4. Cave Page v1 (interactive):
 ```javascript
@@ -484,6 +490,7 @@ Source: https://sketchfab.com/3d-models/rock-material-fa416a6704054bd8a7a176b72b
 Title: Rock material  
 */
 
+---
 
 ## 8.5. Cave Page v2 (professional): 
 ```javascript
@@ -496,6 +503,7 @@ Source: https://sketchfab.com/3d-models/cave-project-659ab58ab2bf426c9236787392e
 Title: Cave Project  
 */
 
+---
 ## 8.6. Lab Page v1 (interactive):
 ```javascript
 /*
