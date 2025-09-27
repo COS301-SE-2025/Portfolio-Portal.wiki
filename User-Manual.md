@@ -278,3 +278,90 @@ Portfolio data displayed includes:
 - Contact  
 
 ---
+
+### 3.1 Forest Template (Professional)
+The **Forest Template** is perfect for creative, artistic, and/or environmentally focused professionals.  
+
+Best suited for:  
+- Artists  
+- Designers  
+- Conservationists  
+- Environmental activists  
+
+It emphasises **creativity** and **sustainability**, giving your portfolio a **natural and artistic feel**.  
+
+**Sections:**  
+- About  
+- Experience  
+- Education  
+- Contact  
+
+---
+
+### 3.2 Forest Template (Interactive)
+The **interactive Forest Template** is fun and immersive.  
+
+The first image displays the **initial camera view** the user will see.  
+When hovering over 1 of the 5 **interactive objects**, that object will **glow** (indicating it’s clickable).  
+
+**Clickable Objects:**  
+1. **Tree** – Portfolio user’s name  
+2. **Tent** – About Me  
+3. **Camp-fire** – Professional Experience  
+4. **Rock** – Education  
+5. **Deer** – Skill set  
+
+Users can move around using **WASD & =- keys** as well as their **mouse/trackpad**.  
+
+---
+
+### 4.1 Lab Template (Professional)
+Aimed at users in **healthcare, research, and science-related fields**.  
+
+Best suited for:  
+- Medical assistants  
+- Lab technicians  
+- Doctors  
+- Nurses  
+- Biomedical researchers  
+- Scientists  
+
+This design conveys **precision, trust, and professionalism**.  
+
+---
+
+### 4.2 Lab Template (Interactive)
+The **fun Lab Template** depicts a chemistry lab scene with:  
+- A professor  
+- Chalkboard  
+- Microscope  
+- Chemical potions  
+
+Includes **3 clickable objects**.  
+Hover over the 3D elements to see which ones they are.  
+Clicking reveals one of:  
+- About  
+- Skills  
+- Education/Experience  
+
+---
+
+### 5.1 Cave Template (Professional)
+The **Cave Template** is designed for:  
+- Geologists  
+- Archaeologists  
+- Mining engineers  
+- Survival instructors  
+- Cave explorers  
+
+This style reflects **adventure, history, and discovery**, giving your portfolio a **rugged yet fascinating theme**.  
+
+---
+
+### 5.2 Cave Template (Interactive)
+The **fun Cave Template** is a **gamified 3D scene**.  
+
+- Starts with a **Cave Explorer loader**.  
+- About, Experience, and Contact sections are interactive.  
+
+---
