@@ -365,3 +365,29 @@ The **fun Cave Template** is a **gamified 3D scene**.
 - About, Experience, and Contact sections are interactive.  
 
 ---
+
+## 7. Support
+If you encounter any issues or need further assistance:  
+- Contact our support team at **support@portfolioportal.com**  
+- Or visit the **Help Menu** (bottom-right of the Home page).  
+
+### FAQ
+**Q1: Can I edit my CV after uploading?**  
+A: You can re-upload a new CV anytime; your portfolio will update.  
+
+**Q2: Which file formats are supported?**  
+A: **PDF** format is currently supported.  
+
+**Q3: Do I need 3D modelling experience?**  
+A: No — all 3D visuals are generated automatically.  
+
+**Q4: Will my data be public?**  
+A: Your portfolio is only visible to people you choose to share it with.  
+
+**Q5: Can I choose my portfolio template?**  
+A: Yes — you can select your preferred theme in the **Templates** section.  
+
+---
+
+## 8. 3D Model Creator Credit
+We would like to give credit to the talented creators of the **free, downloadable 3D models** we used to create the 3D portfolio templates.
