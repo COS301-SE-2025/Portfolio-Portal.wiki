@@ -35,3 +35,29 @@ After selecting **“Get Started”**, you'll be directed to the **Sign Up** pag
 
 **Screenshot:**  
 ![Sign Up Page](image5.png)  
+
+### Enter Email
+Enter a valid **email address** and click the **“Continue”** button again.
+![Sign Up Page](image6.png)  
+
+### Enter Password
+3. Finally, enter a secure password, confirm it, and click the **“Sign up”** button.  
+We recommend using a password with the following:
+- At least **1 capital letter**
+- At least **1 special character**
+- **Combination** of letters and numbers
+
+![Sign Up Page](image7.png)  
+
+---
+
+## 3. Sign In Page (Login)
+The **Sign In Page** allows returning users to access their accounts.  
+
+![Sign Up Page](image8.png)  
+
+1. Enter your **registered email** and **password**.  
+2. Click **“Sign in”** to proceed.  
+3. If this is your first time using Portfolio Portal, select the **“Don't have an account? Sign Up”** link below the sign-in button.  
+
+---
