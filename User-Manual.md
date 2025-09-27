@@ -61,3 +61,49 @@ The **Sign In Page** allows returning users to access their accounts.
 3. If this is your first time using Portfolio Portal, select the **“Don't have an account? Sign Up”** link below the sign-in button.  
 
 ---
+
+
+## 4. Home Page
+Once signed in, you’ll be directed to the **Home Page (4.1)**.  
+
+A left-hand-side navigation bar with links to the following:  
+- **How It Works (4.2)** – a step-by-step guide  
+- **Upload CV (4.3)** – upload your resume for OCR scanning  
+- **Templates (4.4)** – preview the available 3D environments  
+- **About (4.5)** – learn more about the team and project  
+- **Social (4.6)** – explore more templates, like, follow, and interact with others  
+- **Profile (4.7)** – profile settings (name, bio, links, etc)  
+
+You can also scroll through each section vertically.  
+
+For more extensive help, click the **“?”** button at the bottom right of the screen. This opens up the **Help Menu (4.7)**.  
+
+Switch between **dark** and **light mode** using the button in the bottom-left corner of the screen.  
+
+### 4.1 Home (Bring your CV to life)
+
+![Sign Up Page](image9.png)  
+...
+
+### 4.2 How it Works
+
+![Sign Up Page](image10.png)  
+...
+
+### 4.3 Upload your CV
+
+![Sign Up Page](image11.png)  
+
+Click **Upload CV**, select your **PDF file**, and wait for the system to process it.  
+You’ll be redirected to your generated portfolio once complete.  
+
+### 4.4 Templates
+Preview different **3D portfolio styles**, such as:  
+- **Space** – Cosmic-themed environment  
+- **Office** – Professional workspace  
+- **Forest** – Nature-inspired surroundings  
+- **Cave** – Atmospheric, dramatic setting  
+
+Each in **2 versions**:  
+- Professional  
+- Fun (immersive)  
