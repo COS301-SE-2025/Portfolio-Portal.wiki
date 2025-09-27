@@ -107,3 +107,57 @@ Preview different **3D portfolio styles**, such as:
 Each in **2 versions**:  
 - Professional  
 - Fun (immersive)  
+
+
+**Professional template carousel:**  
+![Professional Templates](image-pro-carousel.png)  
+
+**Fun (immersive) template carousel:**  
+![Fun Templates](image-fun-carousel.png)  
+
+### 4.5 About
+Learn more about **Portfolio Portal’s vision**, the development team, and our goal to make CVs **exciting and interactive**.  
+
+![About](image-about-page.png)  
+
+### 4.6 Social
+
+![Social](image-social-page.png)  
+...
+
+### 4.7 Profile
+
+![Profile](image-fun-carousel.png)  
+...
+
+#### 4.7.1 Edit Profile
+If you click on the **“Edit Profile”** button, you will be able to change your **name** and **bio**.  
+You may also add your **LinkedIn, GitHub, and CV URLs** if you wish.  
+
+![Edit Profile](image-edit-profile.png)
+
+---
+
+## 5. Help Menu
+
+### 5.1 Help Menu (Light Mode)
+
+![Help Menu](image-help-menu1.png)
+...
+
+### 5.2 Help Center
+
+![Help Menu](image-help-menu2.png)
+...
+
+### 5.3 Video Tutorials
+
+![Help Menu](image-help-menu3.png)
+...
+
+### 5.4 FAQs
+
+![Help Menu](image-help-menu4.png)
+...
+
+---
