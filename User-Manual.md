@@ -161,3 +161,120 @@ You may also add your **LinkedIn, GitHub, and CV URLs** if you wish.
 ...
 
 ---
+
+## 6. Your 3D-Generated Portfolio Site
+Once your CV is uploaded and processed, you’ll be directed to your own, personalised **3D portfolio website**.  
+
+### What to Expect
+- The content of your CV is presented dynamically in a 3D environment.  
+- You’ll be **randomly or algorithmically assigned a template** (Space, Office, Forest, Lab, or Cave).  
+- Each section of your CV (Education, Experience, Skills) is displayed interactively — explore the scene to discover your achievements.  
+
+### Navigation Tips
+Navigation differs from template to template but in general:  
+- Use your **mouse** or keyboard **WASD+-** to explore the space.  
+- Hover over **clickable (glowing) objects** to reveal more information.  
+
+Each scene is **responsive** and can be viewed on both desktop and mobile.  
+
+---
+
+## 3D Templates (Space, Office, Forest, Lab & Cave)
+There are **2 versions** of each of the 5 templates:  
+1. Clean, professional version  
+2. Fun, interactive version  
+
+### 1.1 Space Template (Professional)
+
+![Space](image-space-template1.png)
+
+The **Space Template** is best suited for users who work in **technology, software, or engineering fields**.  
+If your CV highlights skills such as **programming, AI, machine learning, cybersecurity, astronomy, or physics**, the algorithm is likely to choose this template for you.  
+
+It’s designed for:  
+- Developers  
+- Software engineers  
+- Data scientists  
+- Cutting-edge science & tech professionals  
+
+This template gives your portfolio a **futuristic and innovative look**, matching the **high-tech** and forward-thinking nature of your background!  
+
+**Sections:**  
+- About  
+
+![Space](image-space-template2.png)
+
+- Experience  
+
+![Space](image-space-template3.png)
+
+- Education  
+
+![Space](image-space-template4.png)
+
+- Contact  
+
+![Space](image-space-template5.png)
+
+---
+
+### 1.1 Space Template (Interactive)
+
+![Space2](image-space2-template1.png)
+
+![Space2](image-space2-template2.png)
+
+![Space2](image-space2-template2.png)
+
+![Space2](image-space2-template2.png)
+
+![Space2](image-space2-template2.png)
+---
+
+### 2.1 Office Template (Professional)
+
+![Office](image-office-template1.png)
+
+The **Office Template** is ideal for CVs emphasising **business, management, finance, or corporate roles**.  
+
+Best suited for:  
+- Executives  
+- Consultants  
+- Managers  
+- Business analysts  
+
+This design reflects **structure and professionalism**, showing employers that you have strong **organisational and leadership skills**.  
+
+**Sections:**  
+- About  
+
+![Office](image-office-about.png)
+
+- Experience  
+
+![Office](image-office-experience.png)
+
+- Contact  
+
+![Office](image-office-contact.png)
+
+---
+
+### 2.2 Office Template (Interactive)
+The **interactive Office template** includes 3D models such as:  
+- PCs  
+- Clocks  
+- Servers  
+- Water dispensers  
+
+Users can **navigate up and down**, as well as change their **camera angle** for different viewing perspectives.  
+
+Portfolio data displayed includes:  
+- Name  
+- Job Title  
+- About  
+- Experience  
+- Education  
+- Contact  
+
+---
