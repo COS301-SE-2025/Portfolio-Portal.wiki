@@ -1,13 +1,37 @@
 # Introduction
-
-Portfolio Portal is a modern, easy-to-use platform that turns your CV into an engaging **3D interactive portfolio website**. Instead of sharing a static CV, you can now invite potential employers or clients to explore your career achievements in a visually captivating environment.
+**Portfolio Portal** is a modern, user-friendly platform that transforms your CV into an engaging **3D portfolio website**.  
+Instead of sharing a static CV, you can now invite potential employers or clients to explore your career achievements in a visually captivating environment.  
 
 All you need to do is:
+1. **Sign up for an account**
+2. **Upload your CV as a PDF**
+3. **Watch** as Portfolio Portal transforms your information into a personalised, interactive 3D scene
 
-1. **Sign up** for an account.
+_No technical skills are required — if you can upload a file and click a few buttons, you can use Portfolio Portal._
 
-2. **Upload your CV** as a PDF.
+---
 
-3. Watch as Portfolio Portal transforms your information into a **personalised, interactive 3D scene**.
+## 1. Landing Page
+The **Landing Page** is the first screen you’ll encounter when visiting **Portfolio Portal** ([www.portfolioportal.com](http://www.portfolioportal.com)).  
 
-No technical skills are required — if you can upload a file and click a few buttons, you can use Portfolio Portal.
+- It provides a quick overview of the platform's features.  
+- It invites new users to get started.  
+- Scroll down to learn more about what Portfolio Portal offers.  
+- Click **“Get Started”** to begin the sign-up/sign-in process.  
+
+**Screenshots:**  
+![Landing Page 1](image1.png)  
+![Landing Page 2](image2.png)  
+![Landing Page 3](image3.png)  
+![Landing Page 4](image4.png)  
+
+---
+
+## 2. Sign Up Page (Register)
+After selecting **“Get Started”**, you'll be directed to the **Sign Up** page.  
+
+- If you **do not yet have an account**, enter your first, second or full name and click the **“Continue”** button.  
+- If you **already have an account**, click **“Sign In”**.  
+
+**Screenshot:**  
+![Sign Up Page](image5.png)  
