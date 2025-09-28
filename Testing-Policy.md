@@ -105,7 +105,7 @@ Integration testing verifies that different modules, components, or services wor
 2. **Upload CV**: POST to `http://localhost:5050/api/ocr/upload` with Bearer token and CV file
 
 ### Test Locations
-- `server/tests/integration/__tests__/socialIntegration.test.js`
+- `server/tests/integration/__tests__/social.test.js`
 --
 
 ## 9. Test Environment
