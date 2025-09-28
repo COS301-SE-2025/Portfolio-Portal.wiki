@@ -70,8 +70,45 @@ Each team member is responsible for the testing of the components they worked on
 - **3D Model and Three.js Integration**: Chris
 
 ---
+## 7. Unit Testing
 
-## 7. Test Environment
+### Purpose
+Unit testing verifies the correctness of individual components or modules in isolation, ensuring each piece of code behaves as expected and handles edge cases properly.
+
+### Tools Used
+- **Jest** - Primary testing framework
+- **Command**: `npm test` (run in server directory)
+
+### Test Locations
+- `server/tests/unit/__tests__/`
+
+### Coverage Commands
+- Run tests: `npx jest tests/unit/__tests__/sectionizer.test.js`
+- Get coverage: `npx jest --coverage --collectCoverageFrom "app/utils/sectionizer.js"`
+
+### Key Test Files
+- **sectionizer.test.js** - Tests CV text extraction and processing functions
+- **social.test.js** - Tests social media integration and user interaction logic
+
+--
+## 8. Integration Testing
+
+### Purpose
+Integration testing verifies that different modules, components, or services work together correctly when combined, detecting issues from interactions between units.
+
+### Tools Used
+- **Postman** - Manual API testing
+- **Jest** - Automated integration tests
+
+### Postman Testing Steps
+1. **Login**: POST to `http://localhost:5050/api/users/login` with credentials
+2. **Upload CV**: POST to `http://localhost:5050/api/ocr/upload` with Bearer token and CV file
+
+### Test Locations
+- `server/tests/integration/__tests__/socialIntegration.test.js`
+--
+
+## 9. Test Environment
 
 ### Hardware
 
@@ -92,8 +129,26 @@ Each team member is responsible for the testing of the components they worked on
 - **Security Testing**: OWASP ZAP.
 
 ---
+## 10. Non-Functional Testing
 
-## 8. Defect Management
+### Purpose
+Evaluates system quality attributes such as performance, scalability, reliability, usability, and security.
+
+### Types Covered
+- **Usability** - Google Forms surveys
+- **Performance** - Cypress testing for OCR processing times
+- **Availability** - System uptime monitoring
+- **Scalability** - Load testing capabilities
+
+### Performance Goals
+- CV processing time: < 5 seconds (5000ms)
+- Test location: `frontend/cypress/integrationTests/perf_ocr.cy.js`
+
+### Usability Testing
+- Survey link: [Google Forms Usability Test](https://docs.google.com/forms/d/e/1FAIpQLSf7iFTOtMTGfQd17pkCjx21ouwu1e5npW4eH8Yz-1FazwjV3A/viewform?usp=preview)
+
+--
+## 11. Defect Management
 
 All defects to be logged in **GitHub Issues**.
 
@@ -111,7 +166,16 @@ All defects to be logged in **GitHub Issues**.
 - **Low**: Cosmetic/UI issues.
 
 ---
+## 12. End-to-End Testing
 
+### Purpose
+Validates complete application flow from start to finish, simulating real-world user scenarios across frontend, backend, database, APIs, and external services.
+
+### Tools Used
+- **Cypress** - Automated E2E testing
+
+### Test Location
+- `Portfolio-Portal/frontend/Cypress/`
 ## 9. Entry and Exit Criteria
 
 ### Entry Criteria:
@@ -142,6 +206,15 @@ All defects to be logged in **GitHub Issues**.
 - Use **fallback solutions** for OCR errors, such as manual corrections or alternative methods for text extraction.
 - **Optimize** the 3D rendering pipeline to handle complex assets efficiently.
 
+### Additional Risks:
+- **File format compatibility** issues with various CV types
+- **3D rendering performance** on lower-end devices
+- **OCR accuracy** variations across different document layouts
+
+### Enhanced Mitigation:
+- Comprehensive file format testing with multiple CV samples
+- Performance testing across device specifications
+- Fallback mechanisms for OCR processing errors
 ---
 
 ## 11. Deliverables
