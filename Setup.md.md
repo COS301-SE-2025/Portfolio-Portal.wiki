@@ -15,3 +15,8 @@ Node.js: Version 18 or higher (includes npm). Download from the official site: [
 Git: For cloning the repository (if applicable).
 A code editor like VS Code for development.
 
+Backend-Specific Dependencies
+The backend relies on external tools for image processing, OCR, and PDF handling. Install these based on your operating system.
+Ubuntu/Debian
+Run the following commands in your terminal:
+
