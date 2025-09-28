@@ -8,3 +8,10 @@ Frontend Application (React): Delivers a user-friendly interface for uploading f
 
 This guide walks you through the setup and installation process for both components. Ensure you meet all prerequisites before proceeding.
 
+Prerequisites
+Before installing Portfolio Portal, verify that your system meets the following requirements:
+
+Node.js: Version 18 or higher (includes npm). Download from the official site: [nodejs.org](https://nodejs.org/).
+Git: For cloning the repository (if applicable).
+A code editor like VS Code for development.
+
