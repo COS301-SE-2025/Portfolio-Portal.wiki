@@ -59,3 +59,20 @@ Frontend-Specific Dependencies
 
 Node.js v18+ (as above).
 npm (included with Node.js) or Yarn (install via npm install -g yarn).
+
+Installation Steps
+Assuming you have the project files (e.g., cloned from a repository via git clone <repo-url>), follow these steps to install dependencies for both components.
+1. Backend Installation
+
+Navigate to the backend directory:
+bashcd backend
+
+Install Node.js dependencies:
+bashnpm install
+
+If using Yarn: yarn install.
+
+
+(Optional) Create a .env file in the backend root for configuration (e.g., API keys if required). Example:
+textPORT=5000
+OCR_LANG=eng
