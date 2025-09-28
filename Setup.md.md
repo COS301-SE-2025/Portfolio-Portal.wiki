@@ -105,3 +105,14 @@ Development Mode
 
 Backend: Use npm run dev if Nodemon is configured for auto-reloading.
 Frontend: The default npm start supports hot-reloading.
+
+Troubleshooting
+
+Node.js Version Issues: Use Node Version Manager (nvm) to switch versions: Install from [github.com/nvm-sh/nvm](https://github.com/nvm-sh/nvm).
+OCR Errors: Ensure Tesseract language data is installed and the TESSDATA_PREFIX environment variable points to the tessdata folder if needed.
+Permission Denied (Linux/macOS): Use sudo for installations or check file permissions.
+Windows PATH Issues: Restart your system after updating PATH.
+Dependency Conflicts: Run npm audit fix or delete node_modules and reinstall.
+If issues persist, check the project repository's issues page or console logs for errors.
+
+For advanced configuration or contributions, refer to the project's README or documentation.
