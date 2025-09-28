@@ -45,3 +45,17 @@ Search for "Environment Variables" in Windows Search.
 Edit the "Path" variable under System Variables.
 Add the relevant directories and restart your terminal/Command Prompt.
 
+
+Verification
+After installation, verify the tools:
+
+gm version (GraphicsMagick)
+tesseract --version (Tesseract OCR)
+pdftotext -v (Poppler)
+gswin64c -v (Ghostscript on Windows) or gs -v (other OS)
+
+If any command fails, double-check your PATH.
+Frontend-Specific Dependencies
+
+Node.js v18+ (as above).
+npm (included with Node.js) or Yarn (install via npm install -g yarn).
