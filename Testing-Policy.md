@@ -54,16 +54,14 @@ The following components of the system are in **scope** for testing:
 ## 5. Testing Standards & Best Practices
 
 - Follow **IEEE 829** (Software Test Documentation Standard).
-- Follow **ISTQB** guidelines for terminology and processes.
 - Apply **Test-Driven Development (TDD)** where feasible.
-- **Automate** repetitive tests (using Jest, Cypress, Selenium).
 - Maintain traceability between **requirements**, **test cases**, and **defects**.
 
 ---
 
 ## 6. Roles and Responsibilities
 
-Each team member is responsible for the testing of components they worked on:
+Each team member is responsible for the testing of the components they worked on:
 
 - **OCR & Text Extraction**: Eric
 - **Template Selection Algorithm**: Angelique
