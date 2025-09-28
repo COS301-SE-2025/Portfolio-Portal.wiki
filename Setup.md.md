@@ -29,4 +29,19 @@ First, ensure Homebrew is installed (visit [brew.sh](https://brew.sh/) if not). 
 
 brew install graphicsmagick tesseract poppler ghostscript
 
+Homebrew will handle dependencies automatically. For additional OCR languages, use brew install tesseract-lang.
+
+Windows
+Windows requires manual downloads and PATH configuration. Download the latest versions from official sources:
+
+GraphicsMagick: Download the Windows binary from [graphicsmagick.org/download.html](http://www.graphicsmagick.org/download.html). Choose the Q16 or Q8 version for your architecture (e.g., GraphicsMagick-1.3.43-Q16-win64-dll.exe). Install and add the installation directory (e.g., C:\Program Files\GraphicsMagick-1.3.43-Q16) to your PATH.
+Tesseract OCR: Download from [github.com/UB-Mannheim/tesseract/wiki](https://github.com/UB-Mannheim/tesseract/wiki). Install the executable (e.g., tesseract-ocr-w64-setup-5.4.0.20240606.exe). Add the installation directory (e.g., C:\Program Files\Tesseract-OCR) to your PATH. English language data is included by default; for others, download from [github.com/tesseract-ocr/tessdata](https://github.com/tesseract-ocr/tessdata).
+Poppler: Download the Windows binaries from [poppler.freedesktop.org](https://poppler.freedesktop.org/). Extract the zip file (e.g., poppler-24.09.0) and add the bin folder (e.g., C:\poppler-24.09.0\bin) to your PATH.
+Ghostscript: Download from [ghostscript.com/releases](https://ghostscript.com/releases/). Install the Windows version (e.g., gs10101w64.exe). Add the bin folder (e.g., C:\Program Files\gs\gs10.10.1\bin) to your PATH.
+
+To add to PATH:
+
+Search for "Environment Variables" in Windows Search.
+Edit the "Path" variable under System Variables.
+Add the relevant directories and restart your terminal/Command Prompt.
 
