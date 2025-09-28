@@ -147,9 +147,7 @@ All defects to be logged in **GitHub Issues**.
 ## 11. Deliverables
 
 - **Test Plan**: The overall strategy, scope, and approach for testing.
-- **Test Cases**: Detailed test scenarios, including manual and automated tests.
 - **Test Reports**: Regular progress updates, defect summaries, and coverage metrics.
-- **Final Test Summary**: A comprehensive release readiness document.
 
 ---
 
