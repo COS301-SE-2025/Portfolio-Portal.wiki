@@ -21,3 +21,12 @@ Ubuntu/Debian
 Run the following commands in your terminal:
 sudo apt update
 sudo apt install graphicsmagick tesseract-ocr poppler-utils ghostscript tesseract-ocr-eng
+
+Note: tesseract-ocr-eng installs English language data for OCR. If you need other languages, install additional packages like tesseract-ocr-fra for French.
+
+macOS (using Homebrew)
+First, ensure Homebrew is installed (visit [brew.sh](https://brew.sh/) if not). Then run:
+
+brew install graphicsmagick tesseract poppler ghostscript
+
+
