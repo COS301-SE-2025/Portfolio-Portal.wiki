@@ -19,4 +19,5 @@ Backend-Specific Dependencies
 The backend relies on external tools for image processing, OCR, and PDF handling. Install these based on your operating system.
 Ubuntu/Debian
 Run the following commands in your terminal:
-
+sudo apt update
+sudo apt install graphicsmagick tesseract-ocr poppler-utils ghostscript tesseract-ocr-eng
