@@ -192,7 +192,7 @@ Validates complete application flow from start to finish, simulating real-world 
 
 ---
 
-## 10. Risk Management
+## 13. Risk Management
 
 ### Risks:
 
@@ -217,14 +217,14 @@ Validates complete application flow from start to finish, simulating real-world 
 - Fallback mechanisms for OCR processing errors
 ---
 
-## 11. Deliverables
+## 14. Deliverables
 
 - **Test Plan**: The overall strategy, scope, and approach for testing.
 - **Test Reports**: Regular progress updates, defect summaries, and coverage metrics.
 
 ---
 
-## 12. Continuous Testing & CI/CD
+## 15. Continuous Testing & CI/CD
 
 - Integrate **automated tests** into the **CI/CD pipeline** (GitHub Actions, GitLab CI).
 - Ensure **regression tests** run on every build.
