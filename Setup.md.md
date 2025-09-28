@@ -76,3 +76,13 @@ If using Yarn: yarn install.
 (Optional) Create a .env file in the backend root for configuration (e.g., API keys if required). Example:
 textPORT=5000
 OCR_LANG=eng
+
+2. Frontend Installation
+
+Navigate to the frontend directory:
+bashcd frontend
+
+Install Node.js dependencies:
+bashnpm install
+
+If using Yarn: yarn install.
