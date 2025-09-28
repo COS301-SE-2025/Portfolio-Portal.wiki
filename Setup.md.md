@@ -86,3 +86,22 @@ Install Node.js dependencies:
 bashnpm install
 
 If using Yarn: yarn install.
+
+Running the Application
+Once installed, you can start the backend and frontend separately.
+Starting the Backend
+From the backend directory:
+bashnpm start
+
+This runs the Node.js server (default port: 5000). Check package.json for custom scripts.
+
+Starting the Frontend
+From the frontend directory:
+bashnpm start
+
+This launches the React app (default: http://localhost:3000/). It should open in your browser automatically.
+
+Development Mode
+
+Backend: Use npm run dev if Nodemon is configured for auto-reloading.
+Frontend: The default npm start supports hot-reloading.
